@@ -667,7 +667,7 @@ jobs:
       VCPKG_BINARY_SOURCES: 'clear;files,${{ github.workspace }}/.wiswa-ci/vcpkg-cache,readwrite'
       VCPKG_ROOT: '${{ github.workspace }}/.vcpkg'
     steps:
-      - uses: 'msys2/setup-msys2@ec48f7c5447b3140e2b088413ae3a55687bccb6e'
+      - uses: 'msys2/setup-msys2@3c51bf698df1e37b2261f53cb67797b97761185c'
         with:
           install: 'git zip'
           msystem: 'ucrt64'
@@ -746,7 +746,7 @@ jobs:
     runs-on: windows-latest
     steps:
       # The compiler is the i686 mingw-w64 GCC of MSYS2's mingw32 system.
-      - uses: 'msys2/setup-msys2@ec48f7c5447b3140e2b088413ae3a55687bccb6e'
+      - uses: 'msys2/setup-msys2@3c51bf698df1e37b2261f53cb67797b97761185c'
         with:
           install: 'git zip'
           msystem: 'mingw32'
