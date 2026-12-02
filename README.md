@@ -21,6 +21,8 @@
 
 <!-- WISWA-GENERATED-README:STOP -->
 
+[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/1420-top-gear-rally/)
+
 Coastline is Top Gear Rally for modern computers, built from the reconstructed source of the
 Nintendo 64 game and its PC release, Boss Rally. It runs on Windows, macOS, and Linux with
 Vulkan, Metal, or Direct3D 12.
